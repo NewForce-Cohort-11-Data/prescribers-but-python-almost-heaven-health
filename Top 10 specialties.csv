@@ -1,0 +1,75 @@
+specialty_description,num_prescribers,total_opioid_claims,total_opioid_cost,total_overdose_deaths
+Nurse Practitioner,2693,899155,47415795.23,2386516.0
+Internal Medicine,1301,402031,11941619.58,1326684.0
+Family Practice,1412,467063,13922343.78,870365.0
+Physician Assistant,826,204084,9479255.46,491696.0
+Orthopedic Surgery,444,78564,1037590.08,383072.0
+Dentist,1011,39945,180596.24,338728.0
+Emergency Medicine,650,53539,996631.69,332166.0
+Hematology-Oncology,140,20441,1084873.97,219241.0
+Physical Medicine and Rehabilitation,85,46686,2571746.18,197731.0
+Anesthesiology,67,53587,4151523.53,148264.0
+Neurology,119,19518,1073534.79,139091.0
+General Surgery,335,26101,353113.8,135951.0
+Rheumatology,71,33326,1010242.73,124266.0
+Pain Management,33,42101,3298633.65,100373.0
+Student in an Organized Health Care Education/Training Program,195,4726,53686.18,94678.0
+Urology,170,18051,267712.93,75508.0
+Neurosurgery,74,6986,140557.7,74244.0
+Podiatry,134,7849,72726.86,62993.0
+Medical Oncology,46,5597,509908.02,62013.0
+Interventional Pain Management,22,34042,2653921.96,55264.0
+Otolaryngology,116,4308,51901.79,51053.0
+Oral Surgery (Dentist only),102,9771,51321.63,44572.0
+Hand Surgery,35,4450,38422.0,37869.0
+Plastic and Reconstructive Surgery,59,2760,20975.11,35879.0
+Vascular Surgery,60,4144,34035.53,35380.0
+Obstetrics & Gynecology,80,3886,196135.11,33846.0
+Cardiology,63,5542,75142.86,33248.0
+Ophthalmology,79,4410,18788.94,32844.0
+Dermatology,50,3140,13195.47,26522.0
+Geriatric Medicine,11,4034,141715.93,24657.0
+Radiation Oncology,39,1919,98039.39,23372.0
+Nephrology,43,2080,46921.4,22866.0
+Infectious Disease,16,1964,128385.51,22630.0
+General Practice,56,25507,742036.69,21688.0
+Sports Medicine,21,2063,28001.16,21087.0
+Pulmonary Disease,29,1264,29732.91,15152.0
+Gastroenterology,33,1000,30713.72,14400.0
+Psychiatry,24,1249,104055.88,13824.0
+Hematology,7,926,59264.22,13305.0
+Maxillofacial Surgery,28,3993,22109.38,13249.0
+Hospitalist,22,600,6296.48,12853.0
+Certified Clinical Nurse Specialist,11,4427,268465.78,11386.0
+Colorectal Surgery (Proctology),16,1058,10047.0,11034.0
+Gynecological Oncology,15,731,10015.66,10967.0
+Thoracic Surgery,17,842,7301.86,10428.0
+Cardiac Surgery,16,1062,10929.69,7871.0
+Surgical Oncology,14,641,3793.27,7869.0
+Addiction Medicine,2,752,70528.89,7335.0
+Diagnostic Radiology,13,350,21611.76,7125.0
+Pediatric Medicine,12,787,15640.5,6744.0
+Orthopaedic Surgery,7,235,4485.23,6587.0
+Clinical Cardiac Electrophysiology,10,418,2432.92,5847.0
+Hospice and Palliative Care,4,156,4193.23,5512.0
+Specialist,9,302,18850.4,5219.0
+Osteopathic Manipulative Medicine,6,1906,41629.74,5145.0
+Registered Nurse,5,1175,78074.74,5106.0
+Clinic or Group Practice,9,3048,133497.2,5002.0
+Endocrinology,7,968,19994.71,4702.0
+Psychiatry & Neurology,7,552,75544.88,4517.0
+Plastic Surgery,8,151,1614.34,4118.0
+Interventional Cardiology,7,184,1478.53,3218.0
+Certified Nurse Midwife,3,229,4209.17,2955.0
+Clinical Pharmacology,1,151,6217.84,2835.0
+Certified Registered Nurse Anesthetist (CRNA),2,118,7039.83,2756.0
+Oral & Maxillofacial Surgery,4,536,2595.89,2732.0
+Interventional Radiology,3,88,603.34,2390.0
+Preventive Medicine,3,208,1393.26,1528.0
+Surgery,1,39,262.79,1366.0
+Case Manager/Care Coordinator,1,36,1801.7,1366.0
+Optometry,2,61,2436.38,761.0
+Allergy/ Immunology,1,12,968.68,689.0
+General Acute Care Hospital,1,11,189.67,689.0
+Critical Care (Intensivists),1,11,948.49,567.0
+Clinic/Center,1,58,834.82,410.0
